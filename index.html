@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FinVista | Modern Banking</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            'fin-bg-light': '#EDEADE',
+            purple: {
+              50: '#fdf5ff',
+              100: '#f8ebff',
+              200: '#f2d6ff',
+              300: '#e7b3ff',
+              400: '#d480ff',
+              500: '#800080',
+              600: '#730073',
+              700: '#600060',
+              800: '#500050',
+              900: '#400040',
+            },
+          },
+        },
+      },
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      overflow-x: hidden;
+    }
+    .scrollbar-hide::-webkit-scrollbar {
+      display: none;
+    }
+    .scrollbar-hide {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+    .custom-gradient {
+      background: linear-gradient(135deg, #800080 0%, #600060 100%);
+    }
+    .glass-effect {
+      backdrop-filter: blur(10px);
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    /* Global Text Override for Dark Theme Purple */
+    .dark .text-purple-300,
+    .dark .text-purple-400,
+    .dark .text-purple-500,
+    .dark .text-purple-600 {
+      color: #FF2EFF !important;
+    }
+    
+    /* Animated Background for Login */
+    @keyframes ken-burns {
+      0% { transform: scale(1.1) translate(0, 0); }
+      50% { transform: scale(1.2) translate(-2%, -1%); }
+      100% { transform: scale(1.1) translate(0, 0); }
+    }
+    .animate-ken-burns {
+      animation: ken-burns 40s ease-in-out infinite;
+    }
+
+    /* Floating Glow Effect */
+    @keyframes float-glow {
+      0%, 100% { transform: translate(-10%, -10%) scale(1); opacity: 0.3; }
+      50% { transform: translate(10%, 10%) scale(1.2); opacity: 0.6; }
+    }
+    .animate-float-glow {
+      animation: float-glow 15s ease-in-out infinite;
+    }
+
+    /* Smooth transitions for theme switching */
+    *, *::before, *::after {
+      transition-property: background-color, border-color, color, fill, stroke;
+      transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+      transition-duration: 300ms;
+    }
+  </style>
+<script type="importmap">
+{
+  "imports": {
+    "react-router-dom": "https://esm.sh/react-router-dom@^7.13.0",
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react": "https://esm.sh/react@^19.2.4",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "@google/genai": "https://esm.sh/@google/genai@^1.41.0",
+    "recharts": "https://esm.sh/recharts@^3.7.0",
+    "lucide-react": "https://esm.sh/lucide-react@^0.564.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body class="bg-fin-bg-light text-gray-900 dark:bg-[#0a0a0a] dark:text-gray-100 transition-colors duration-300">
+  <div id="root"></div>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>

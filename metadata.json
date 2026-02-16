@@ -1,0 +1,8 @@
+{
+  "name": "FinVi",
+  "description": "A high-performance, secure, and visually stunning fintech application featuring multi-wallet support, transaction tracking, loan management, and an integrated AI financial assistant.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
